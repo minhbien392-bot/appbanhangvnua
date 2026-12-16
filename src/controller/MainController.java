@@ -39,7 +39,7 @@ public class MainController {
     @FXML
     private void showManage() {
         setActive(btnManage);
-        showComingSoon("Quản lý sản phẩm");
+        load("/view/product-manage.fxml");
     }
 
     @FXML
