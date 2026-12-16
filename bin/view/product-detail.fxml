@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.ProductDetailController" spacing="18">
+    <padding><Insets top="24" right="32" bottom="28" left="32"/></padding>
+
+    <Button text="← Quay lại danh sách" styleClass="back-button" onAction="#goBack"/>
+
+    <HBox spacing="28" VBox.vgrow="ALWAYS">
+        <StackPane fx:id="imageBox" styleClass="image-box" alignment="CENTER"
+                   minWidth="300" maxWidth="300" minHeight="390" maxHeight="390"/>
+
+        <VBox spacing="8" HBox.hgrow="ALWAYS">
+            <Label fx:id="lblCategory" styleClass="category"/>
+            <Label fx:id="lblName" styleClass="page-title" wrapText="true" minHeight="-Infinity"/>
+            <Label fx:id="lblPrice" styleClass="price-large"/>
+            <Label fx:id="lblStock" styleClass="muted"/>
+            <Label fx:id="lblDescription" wrapText="true" minHeight="-Infinity"/>
+
+            <TableView fx:id="tblDetails" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colColor" text="Màu"/>
+                    <TableColumn fx:id="colSize" text="Size"/>
+                    <TableColumn fx:id="colQuantity" text="Tồn kho"/>
+                    <TableColumn fx:id="colStatus" text="Trạng thái"/>
+                </columns>
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+            </TableView>
+        </VBox>
+    </HBox>
+</VBox>
