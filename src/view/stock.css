@@ -1,0 +1,31 @@
+/* Giao diện riêng của màn hình Quản lý kho (tiền tố stock- để không trùng với CSS của người khác) */
+.stock-banner-out {
+    -fx-background-color: #fee2e2; -fx-text-fill: #b91c1c; -fx-font-weight: bold;
+    -fx-background-radius: 8; -fx-padding: 10 14 10 14;
+}
+.stock-banner-low {
+    -fx-background-color: #fef3c7; -fx-text-fill: #92400e;
+    -fx-background-radius: 8; -fx-padding: 10 14 10 14;
+}
+.stock-panel {
+    -fx-background-color: white; -fx-background-radius: 10;
+    -fx-border-color: #e5e7eb; -fx-border-radius: 10; -fx-padding: 12 14 12 14;
+}
+.stock-btn-primary {
+    -fx-background-color: #2563eb; -fx-text-fill: white; -fx-background-radius: 8;
+    -fx-padding: 8 16 8 16; -fx-cursor: hand;
+}
+.stock-btn-primary:hover { -fx-background-color: #1d4ed8; }
+.stock-btn-secondary {
+    -fx-background-color: white; -fx-border-color: #d1d5db; -fx-background-radius: 8;
+    -fx-border-radius: 8; -fx-padding: 8 16 8 16; -fx-cursor: hand;
+}
+.stock-btn-secondary:hover { -fx-background-color: #f3f4f6; }
+.stock-msg-ok { -fx-text-fill: #15803d; }
+.stock-msg-err { -fx-text-fill: #b91c1c; }
+.table-row-cell.stock-row-out {
+    -fx-control-inner-background: #fee2e2; -fx-control-inner-background-alt: #fee2e2;
+}
+.table-row-cell.stock-row-low {
+    -fx-control-inner-background: #fef3c7; -fx-control-inner-background-alt: #fef3c7;
+}
