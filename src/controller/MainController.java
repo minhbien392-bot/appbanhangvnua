@@ -52,6 +52,7 @@ public class MainController {
     private void showSales() {
         setActive(btnSales);
         showComingSoon("Bán hàng");
+        load("/view/ban-hang.fxml");
     }
 
     // Nạp file fxml vào vùng nội dung và trả về controller của file đó
